@@ -22,7 +22,6 @@ def main() -> None:
     assert "\n" not in text, "excuse must be a single line"
     directory = os.path.dirname(OUTPUT_PATH)
     os.makedirs(directory, exist_ok=True)
-    os.chmod(directory, 0o755)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as handle:
         handle.write(text)
     os.chmod(OUTPUT_PATH, 0o644)
